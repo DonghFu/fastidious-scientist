@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Fastidious Scientist"
+  short_description: "先读研究工作区，再建立可交接的实验索引、看板与启动确认流程"
+  default_prompt: "用 $fastidious-scientist 先读当前工作区并确认研究方向，再初始化为可交接的实验项目。"

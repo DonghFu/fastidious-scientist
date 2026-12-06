@@ -1,0 +1,15 @@
+{
+  "research_direction": "比较 WebShop 中任务结果门控对无 skill 贪心成功率的影响。",
+  "direction_source": "workspace",
+  "evidence": [
+    {"path": "configs/baseline.yaml", "finding": "训练基线及固定验证集的配置入口。"},
+    {"path": "src/train.py", "finding": "训练读取配置并写逐步指标。"}
+  ],
+  "notes": {
+    "agent": "代码入口见 src/train.py，基线配置见 configs/baseline.yaml。各目录职责按实际文件整理。说明固定题单、模型版本和可核对的日志路径。",
+    "handoff": "复用固定题单与基座。每个门控变体使用独立 ID 和输出目录。启动及续跑调用本项目真实命令。",
+    "redline": "启动前核对题单哈希、模型 revision、每题采样数、GRPO 权重和蒸馏系数。说明哪些差异属于本次消融。",
+    "task": "逐次记录固定验证集和独立测试集的题数、成功率、指标定义与 checkpoint。续跑注明恢复步及生效超参。"
+  },
+  "primary_metric": "validation_accuracy"
+}

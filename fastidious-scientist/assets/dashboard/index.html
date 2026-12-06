@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b2b">
+  <title>实验管理台</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="masthead">
+      <div><div class="project" id="project"></div><h1>实验管理台</h1></div>
+      <div class="sync" id="sync"></div>
+    </div>
+  </header>
+  <main>
+    <dl id="stats" class="stats" aria-label="实验统计"></dl>
+    <div class="workspace">
+      <section class="surface trend" aria-labelledby="trend-title">
+        <div class="section-head">
+          <h2 id="trend-title">指标趋势</h2>
+          <label class="visually-hidden" for="metric">选择指标</label>
+          <select id="metric"></select>
+        </div>
+        <div class="chart-area">
+          <canvas id="chart" aria-label="可见实验的所选指标曲线" role="img"></canvas>
+          <p id="chart-empty" class="empty" hidden>登记实测指标后会显示曲线。</p>
+        </div>
+        <div id="legend" class="legend" aria-label="实验曲线图例"></div>
+      </section>
+      <aside class="surface details" id="detail" aria-label="实验详情"></aside>
+    </div>
+    <section class="surface" aria-labelledby="runs-title">
+      <div class="section-head run-head">
+        <h2 id="runs-title">实验记录</h2>
+        <div class="filters">
+          <label class="visually-hidden" for="search">搜索实验</label>
+          <input id="search" type="search" placeholder="搜索名称、模型或实验 ID">
+          <label class="visually-hidden" for="state">筛选状态</label>
+          <select id="state"><option value="">所有状态</option></select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table><thead><tr><th scope="col">实验</th><th scope="col">状态</th>
+          <th scope="col">进度</th><th scope="col">最近核验</th></tr></thead>
+          <tbody id="runs"></tbody></table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

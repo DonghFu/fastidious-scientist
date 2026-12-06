@@ -1,0 +1,21 @@
+{
+  "name": "",
+  "objective": "",
+  "method": "",
+  "pipeline": [],
+  "code": {"source": "", "revision": ""},
+  "model": {"name": "", "revision": "", "location": ""},
+  "datasets": [{"name": "", "split": "", "revision": "", "location": ""}],
+  "benchmark": {"name": "", "split": "", "protocol": "", "metrics": []},
+  "hyperparameters": {},
+  "run": {
+    "location": "",
+    "cwd": "",
+    "command": "",
+    "output": "",
+    "resources": "",
+    "log_sources": [],
+    "recovery": ""
+  },
+  "config_files": []
+}
