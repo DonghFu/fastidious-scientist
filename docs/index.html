@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="让 Codex 等 Agent 先核对工作区，再登记、启动和复现 AI 实验。">
+  <meta name="theme-color" content="#f6f2e9">
+  <meta property="og:title" content="The Fastidious Scientist">
+  <meta property="og:description" content="让每一次 AI 实验都有据可查。">
+  <meta property="og:image" content="https://donghfu.github.io/fastidious-scientist/images/research-still-life.jpg">
+  <title>The Fastidious Scientist · AI 实验工作区</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="project.css">
+  <script defer src="project.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="top shell">
+    <a class="brand" href="./" aria-label="The Fastidious Scientist 首页">
+      <img src="images/logo.png" alt="" width="42" height="42">
+      <span>THE FASTIDIOUS<br>SCIENTIST</span>
+    </a>
+    <nav class="nav" aria-label="页面导航">
+      <a href="#workflow">工作流</a>
+      <a href="#dashboard">看板</a>
+      <a href="#install">安装</a>
+    </nav>
+    <a class="source-link" href="https://github.com/DonghFu/fastidious-scientist">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <h1 id="hero-heading">The Fastidious<br>Scientist<span>.</span></h1>
+        <p class="hero-line">让每一次 AI 实验都有据可查</p>
+        <p class="hero-description">跑了半天才发现跟 baseline 用的题单不同，想复跑却找不到当时的配置。把核对放到开跑前，让下一位 Agent 顺着记录就能接手。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#install">把 Skill 装给 Agent <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#dashboard">看真实项目案例 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-mat">
+          <img src="images/research-still-life.jpg" alt="" width="1402" height="1122" fetchpriority="high">
+        </div>
+      </figure>
+    </section>
+
+    <section class="workflow shell" id="workflow" aria-labelledby="workflow-heading">
+      <header class="section-head">
+        <h2 id="workflow-heading">从工作区到实验记录</h2>
+        <p>以项目里的代码、配置和日志为依据，把跑前确认和跑后核验串起来。</p>
+      </header>
+      <ol class="workflow-grid">
+        <li>
+          <div class="motif motif-read" aria-hidden="true"><i></i><b></b></div>
+          <h3>先读工作区</h3>
+          <p>核对现有代码、配置、评测与日志，确认研究问题。把真实路径写进项目导航和交接文档。</p>
+        </li>
+        <li>
+          <div class="motif motif-check" aria-hidden="true"><i></i><b></b></div>
+          <h3>登记并确认</h3>
+          <p>对齐数据、模型、benchmark 和超参。先登记方案，等用户明确确认该版本，再启动。</p>
+        </li>
+        <li>
+          <div class="motif motif-track" aria-hidden="true"><i></i><b></b></div>
+          <h3>用证据更新</h3>
+          <p>询问进展时先核实日志、作业或评测文件，再同步结果与出处到实验日志和看板。</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="case" id="dashboard" aria-labelledby="case-heading">
+      <div class="shell case-inner">
+        <div class="case-copy">
+          <h2 id="case-heading"><span>PROPS Lab</span> 的实验看板</h2>
+          <p>PROPS 项目用这套看板跟踪 WebShop 和 ScienceWorld 实验。各次运行的状态、评测曲线、配置和 checkpoint 都可以集中查看，结果可以顺着条目回到原始记录。</p>
+        </div>
+        <figure class="dashboard">
+          <div class="dashboard-top"><span class="window-dots" aria-hidden="true"></span><span>PROPS Lab · 实验总览</span></div>
+          <a href="images/props-lab-dashboard.png" aria-label="打开 PROPS Lab 看板原图">
+            <img src="images/props-lab-dashboard.png" alt="PROPS Lab 实验看板快照，显示运行数量、固定集正确率、指标曲线和检查点" width="2940" height="1620" loading="lazy">
+          </a>
+          <figcaption><span>原项目看板快照</span><a href="images/props-lab-dashboard.png">查看原图 ↗</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="files shell" aria-labelledby="files-heading">
+      <header>
+        <h2 id="files-heading">接手时，从哪找？</h2>
+        <p>每份文档都从当前工作区的证据写起。已有说明会保留，新增的项目指南写入独立区块。</p>
+        <a class="text-link" href="https://github.com/DonghFu/fastidious-scientist#初始化后去哪里找什么">在 README 查看完整目录 <span aria-hidden="true">↗</span></a>
+      </header>
+      <dl class="file-list">
+        <div><dt><code>AGENTS.md</code><code>agent.md</code></dt><dd>接手入口、研究方向、代码与资源位置</dd></div>
+        <div><dt><code>file-index.md</code></dt><dd>逐文件索引，覆盖 Git 忽略的工作区文件</dd></div>
+        <div><dt><code>handoff.md</code></dt><dd>新实验放哪，如何复用、启动、续跑与汇总</dd></div>
+        <div><dt><code>redline.md</code></dt><dd>启动前必须确认的参数与评测口径</dd></div>
+        <div><dt><code>task.md</code></dt><dd>单次实验的配置、确认、进展和结果出处</dd></div>
+        <div><dt><code>experiment-dashboard/</code></dt><dd>运行列表、指标曲线和实验详情</dd></div>
+      </dl>
+    </section>
+
+    <section class="install shell" id="install" aria-labelledby="install-heading">
+      <div class="install-inner">
+        <div class="install-art" aria-hidden="true"><span></span><i></i><b></b></div>
+        <div class="install-content">
+          <h2 id="install-heading">一句话，开始接手</h2>
+          <p>在要整理的项目里，把这段发给 Codex 或支持 Agent Skills 的工具。</p>
+          <div class="prompt">
+            <pre id="install-prompt">请从 https://github.com/DonghFu/fastidious-scientist 安装 fastidious-scientist/ 目录中的 Agent Skill。将它放进你实际读取的用户级 Skill 目录，核对 SKILL.md，保留已有同名版本的本地改动。然后用这个 Skill 先读当前工作区、确认研究方向，再初始化实验导航、交接说明、登记工具与看板。</pre>
+            <button id="copy-prompt" type="button" hidden>复制提示词 <span aria-hidden="true">↗</span></button>
+            <span class="copy-status" role="status" id="copy-status"></span>
+          </div>
+          <a class="text-link" href="https://github.com/DonghFu/fastidious-scientist#手动安装到-codex">查看手动安装 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <a class="brand" href="./">
+      <img src="images/logo.png" alt="" width="42" height="42">
+      <span>THE FASTIDIOUS<br>SCIENTIST</span>
+    </a>
+    <a class="source-link" href="https://github.com/DonghFu/fastidious-scientist">查看源代码 <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

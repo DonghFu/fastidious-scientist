@@ -3,6 +3,18 @@
 </p>
 <h1 align="center">The Fastidious Scientist</h1>
 <p align="center">一个让 Codex 等 Agent 接手、登记和复现实验的 Skill</p>
+<p align="center">
+  <strong><a href="https://donghfu.github.io/fastidious-scientist/">项目主页 ↗</a></strong>
+  &nbsp; · &nbsp;
+  <a href="#让你的-agent-安装并初始化">安装 Skill</a>
+  &nbsp; · &nbsp;
+  <a href="#实验看板长什么样">查看实验看板</a>
+</p>
+<p align="center">
+  <a href="https://donghfu.github.io/fastidious-scientist/">
+    <img src="docs/images/research-still-life.jpg" alt="钴蓝桌面上的玻璃烧瓶、打勾的实验卡和实验记录本" width="620">
+  </a>
+</p>
 
 ## 我为什么做这个 Skill
 
